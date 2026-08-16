@@ -1,0 +1,6 @@
+{
+  "name": "Receipt / Invoice Parser",
+  "description": "Turn raw receipts and invoices into structured ledger entries with AI extraction and human review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
